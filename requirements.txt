@@ -1,0 +1,5 @@
+torch
+transformers
+accelerate
+bitsandbytes
+flash-attn>=2.0.0  # flash attention 2 is not required, but will speed things up. Feel free to comment this line.

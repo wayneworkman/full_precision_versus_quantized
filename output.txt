@@ -1,0 +1,868 @@
+============================================================
+AUTOMATED CODE BENCHMARK (7B vs 14B)
+============================================================
+
+>>> STARTING SCENARIO: 7B-BF16
+
+Loading Qwen/Qwen2.5-7B-Instruct (bf16)...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 288.46it/s]
+Moving model to GPU... Done.
+Loaded with Flash Attention 2 + bf16
+
+[7B-BF16] Running Test: Time String Parser
+95400
+2710
+  Iter 1: PASS
+95400
+2710
+  Iter 2: PASS
+95400
+2710
+  Iter 3: PASS
+95400
+2710
+  Iter 4: PASS
+95400
+2710
+  Iter 5: PASS
+95400
+2710
+  Iter 6: PASS
+95400
+2710
+  Iter 7: PASS
+95400
+2710
+  Iter 8: PASS
+95400
+2710
+  Iter 9: PASS
+95400
+2710
+  Iter 10: PASS
+95400
+2710
+  Iter 11: PASS
+95400
+2710
+  Iter 12: PASS
+95400
+2710
+  Iter 13: PASS
+95400
+2710
+  Iter 14: PASS
+95400
+2710
+  Iter 15: PASS
+95400
+2710
+  Iter 16: PASS
+95400
+2710
+  Iter 17: PASS
+95400
+2710
+  Iter 18: PASS
+95400
+2710
+  Iter 19: PASS
+95400
+2710
+  Iter 20: PASS
+
+[7B-BF16] Running Test: Priority Processor
+  Iter 1: FAIL (TypeError: bad operand type for unary -: 'str')
+  Iter 2: PASS
+['low', 'medium', 'high', 'urgent']
+  Iter 3: PASS
+  Iter 4: FAIL (TypeError: bad operand type for unary -: 'str')
+  Iter 5: PASS
+  Iter 6: PASS
+['low', 'critical', 'high', 'urgent', 'medium']
+  Iter 7: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 8: PASS
+  Iter 9: PASS
+  Iter 10: FAIL (TypeError: bad operand type for unary -: 'str')
+  Iter 11: PASS
+  Iter 12: PASS
+  Iter 13: PASS
+  Iter 14: PASS
+  Iter 15: FAIL (TypeError: bad operand type for unary -: 'str')
+['high', 'urgent', 'low', 'medium-priority', 'medium']
+  Iter 16: PASS
+  Iter 17: PASS
+['low', 'critical', 'high', 'medium2', 'medium1']
+  Iter 18: PASS
+  Iter 19: PASS
+['low', 'medium', 'high', 'critical']
+  Iter 20: PASS
+
+[7B-BF16] Running Test: Hex Color Averager
+#000000
+  Iter 1: FAIL (AssertionError)
+#000000
+  Iter 2: FAIL (AssertionError)
+#7F7F7F
+  Iter 3: PASS
+#000000
+  Iter 4: FAIL (AssertionError)
+#7F7F7F
+  Iter 5: PASS
+#000000
+  Iter 6: FAIL (AssertionError)
+#000000
+  Iter 7: FAIL (AssertionError)
+#7F7F7F
+  Iter 8: PASS
+#000000
+  Iter 9: FAIL (AssertionError)
+#000000
+  Iter 10: FAIL (AssertionError)
+#000000
+  Iter 11: FAIL (AssertionError)
+#000000
+  Iter 12: FAIL (AssertionError)
+#000000
+  Iter 13: FAIL (AssertionError)
+#000000
+  Iter 14: FAIL (AssertionError)
+#000000
+  Iter 15: FAIL (AssertionError)
+#000000
+  Iter 16: FAIL (AssertionError)
+#000000
+  Iter 17: FAIL (AssertionError)
+#000000
+  Iter 18: FAIL (AssertionError)
+#000000
+  Iter 19: FAIL (AssertionError)
+#7F7F7F
+  Iter 20: PASS
+
+[7B-BF16] Running Test: Date Difference
+  Iter 1: PASS
+  Iter 2: PASS
+  Iter 3: PASS
+  Iter 4: PASS
+  Iter 5: PASS
+  Iter 6: PASS
+  Iter 7: PASS
+  Iter 8: PASS
+  Iter 9: PASS
+  Iter 10: PASS
+  Iter 11: PASS
+  Iter 12: PASS
+  Iter 13: PASS
+  Iter 14: PASS
+  Iter 15: PASS
+  Iter 16: PASS
+  Iter 17: PASS
+  Iter 18: PASS
+  Iter 19: PASS
+  Iter 20: PASS
+
+[7B-BF16] Running Test: JSON Path Finder
+  Iter 1: PASS
+  Iter 2: PASS
+  Iter 3: PASS
+  Iter 4: PASS
+  Iter 5: PASS
+  Iter 6: PASS
+  Iter 7: PASS
+  Iter 8: PASS
+  Iter 9: PASS
+  Iter 10: PASS
+  Iter 11: PASS
+  Iter 12: PASS
+  Iter 13: PASS
+  Iter 14: PASS
+  Iter 15: PASS
+  Iter 16: PASS
+  Iter 17: PASS
+  Iter 18: PASS
+  Iter 19: PASS
+  Iter 20: PASS
+
+[7B-BF16] Running Test: URL Query Parser
+{'foo': ['1', '3'], 'bar': '2'}
+{'foo': ['', '3'], 'bar': '2'}
+{'foo': None, 'bar': '2'}
+{'': None}
+  Iter 1: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'a': ['b', 'c'], 'd': 'e'}
+  Iter 2: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 3: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 4: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'foo': '', 'bar': ''}
+{'foo': None, 'bar': 'baz'}
+{'': None}
+  Iter 5: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 6: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'foo': ['', '3'], 'bar': '2'}
+{'foo': None, 'bar': '2'}
+{'': None}
+  Iter 7: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': 'b', 'c': 'd', 'e': 'f', 'g': 'h', 'h': ['i', 'j']}
+  Iter 8: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 9: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'a': ['b', 'c'], 'd': 'e'}
+  Iter 10: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 11: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 12: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 13: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 14: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': 'b', 'c': 'd', 'e': 'f', 'g': 'h', 'h': ['i', 'j']}
+  Iter 15: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': ['b', 'c'], 'd': 'e'}
+  Iter 16: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': 'b', 'c': 'd', 'e': 'f', 'g': 'h', 'h': ['i', 'j']}
+  Iter 17: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 18: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': 'b', 'c': 'd', 'e': 'f', 'g': 'h', 'h': ['i', 'j']}
+  Iter 19: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': 'b', 'c': 'd', 'e': 'f', 'g': 'h', 'h': ['i', 'j']}
+  Iter 20: PASS
+
+[7B-BF16] Running Test: Inventory Ledger
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 1: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 2: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 3: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 4: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 5: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 6: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 7: PASS
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 8: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 9: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 10: PASS
+{'Apple': 3, 'Banana': 3, 'Cherry': 10}
+  Iter 11: PASS
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 12: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 13: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 14: PASS
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 15: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 16: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 17: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 18: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 19: PASS
+{'Apple': 3, 'Banana': 2, 'Orange': 4}
+  Iter 20: PASS
+
+[7B-BF16] Running Test: Semantic Version Sort
+  Iter 1: PASS
+  Iter 2: PASS
+  Iter 3: PASS
+  Iter 4: PASS
+  Iter 5: PASS
+  Iter 6: PASS
+  Iter 7: PASS
+  Iter 8: PASS
+  Iter 9: PASS
+  Iter 10: PASS
+  Iter 11: PASS
+  Iter 12: PASS
+  Iter 13: PASS
+  Iter 14: PASS
+  Iter 15: PASS
+  Iter 16: PASS
+  Iter 17: PASS
+  Iter 18: PASS
+  Iter 19: PASS
+  Iter 20: PASS
+
+[7B-BF16] Running Test: Dependency Resolution
+  Iter 1: PASS
+  Iter 2: PASS
+  Iter 3: PASS
+  Iter 4: PASS
+  Iter 5: PASS
+  Iter 6: PASS
+  Iter 7: PASS
+  Iter 8: PASS
+  Iter 9: PASS
+  Iter 10: PASS
+  Iter 11: PASS
+  Iter 12: PASS
+  Iter 13: PASS
+  Iter 14: PASS
+  Iter 15: PASS
+  Iter 16: PASS
+  Iter 17: PASS
+  Iter 18: PASS
+  Iter 19: PASS
+  Iter 20: PASS
+
+[7B-BF16] Running Test: Manual Subnet Calc
+0.1.168.192
+  Iter 1: FAIL (AssertionError)
+192.168.1.0
+  Iter 2: PASS
+0.1.168.192
+  Iter 3: FAIL (AssertionError)
+192.168.1.0
+  Iter 4: PASS
+192.168.1.0
+  Iter 5: PASS
+192.168.1.0
+  Iter 6: PASS
+192.168.1.0
+  Iter 7: PASS
+0.1.168.192
+  Iter 8: FAIL (AssertionError)
+192.168.1.0
+  Iter 9: PASS
+192.168.1.0
+  Iter 10: PASS
+192.168.1.0
+  Iter 11: PASS
+192.168.1.0
+  Iter 12: PASS
+192.168.1.0
+  Iter 13: PASS
+192.168.1.0
+  Iter 14: PASS
+192.168.1.0
+  Iter 15: PASS
+0.192.168.1
+  Iter 16: FAIL (AssertionError)
+0.192.168.1
+  Iter 17: FAIL (AssertionError)
+0.1.168.192
+  Iter 18: FAIL (AssertionError)
+0.1.168.192
+  Iter 19: FAIL (AssertionError)
+192.168.1.0
+  Iter 20: PASS
+
+[7B-BF16] Running Test: Water Tank Sim
+Final volume after 60 minutes: 605L
+  Iter 1: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 2: PASS
+  Iter 3: PASS
+-4855
+  Iter 4: FAIL (AssertionError)
+Final volume in the tank after 60 minutes: 605L
+  Iter 5: PASS
+  Iter 6: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 7: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 8: PASS
+-4855
+  Iter 9: FAIL (AssertionError)
+  Iter 10: PASS
+605
+  Iter 11: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 12: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 13: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 14: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 15: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 16: PASS
+-2615
+  Iter 17: FAIL (AssertionError)
+Final volume in the tank after 60 minutes: 605L
+  Iter 18: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 19: PASS
+Final volume in the tank after 60 minutes: 605L
+  Iter 20: PASS
+Unloading model...
+
+>>> STARTING SCENARIO: 7B-8bit
+
+Loading Qwen/Qwen2.5-7B-Instruct (8bit)...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.59s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.80s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.88s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.67s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.72s/it]
+Loaded with Flash Attention 2 + 8bit
+
+[7B-8bit] Running Test: Time String Parser
+  Iter 1: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+95400
+2710
+  Iter 2: PASS
+  Iter 3: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+95400
+2710
+  Iter 4: PASS
+95400
+2710
+  Iter 5: PASS
+  Iter 6: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+95400
+2710
+  Iter 7: PASS
+  Iter 8: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+95400
+2710
+  Iter 9: PASS
+95400
+2710
+  Iter 10: PASS
+95400
+2710
+  Iter 11: PASS
+  Iter 12: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+  Iter 13: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+  Iter 14: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+95400
+2710
+  Iter 15: PASS
+95400
+2710
+  Iter 16: PASS
+95400
+2710
+  Iter 17: PASS
+  Iter 18: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+95400
+2710
+  Iter 19: PASS
+  Iter 20: FAIL (NameError: name 're' is not defined. Did you forget to import 're')
+
+[7B-8bit] Running Test: Priority Processor
+['low', 'high', 'urgent', 'medium']
+  Iter 1: PASS
+['low', 'medium', 'high', 'urgent']
+  Iter 2: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 3: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 4: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 5: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 6: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 7: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 8: PASS
+['low', 'medium', 'urgent', 'high']
+  Iter 9: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 10: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 11: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 12: PASS
+  Iter 13: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 14: PASS
+  Iter 15: PASS
+['low', 'medium', 'high', 'critical']
+  Iter 16: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 17: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 18: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 19: PASS
+['low', 'high', 'urgent', 'medium']
+  Iter 20: PASS
+
+[7B-8bit] Running Test: Hex Color Averager
+#000000
+  Iter 1: FAIL (AssertionError)
+#000000
+  Iter 2: FAIL (AssertionError)
+#00007F
+  Iter 3: FAIL (AssertionError)
+#000000
+  Iter 4: FAIL (AssertionError)
+#000000
+  Iter 5: FAIL (AssertionError)
+#00007F
+  Iter 6: FAIL (AssertionError)
+#00007F
+  Iter 7: FAIL (AssertionError)
+#000000
+  Iter 8: FAIL (AssertionError)
+#00007F
+  Iter 9: FAIL (AssertionError)
+#00007F
+  Iter 10: FAIL (AssertionError)
+#000000
+  Iter 11: FAIL (AssertionError)
+#000000
+  Iter 12: FAIL (AssertionError)
+#000000
+  Iter 13: FAIL (AssertionError)
+#000000
+  Iter 14: FAIL (AssertionError)
+#00007F
+  Iter 15: FAIL (AssertionError)
+#00007F
+  Iter 16: FAIL (AssertionError)
+#000000
+  Iter 17: FAIL (AssertionError)
+#000000
+  Iter 18: FAIL (AssertionError)
+#000000
+  Iter 19: FAIL (AssertionError)
+#000000
+  Iter 20: FAIL (AssertionError)
+
+[7B-8bit] Running Test: Date Difference
+  Iter 1: FAIL (SyntaxError: invalid syntax)
+364
+9
+31
+  Iter 2: PASS
+395
+106
+  Iter 3: FAIL (AssertionError)
+364
+45
+320
+  Iter 4: PASS
+395
+106
+  Iter 5: FAIL (AssertionError)
+  Iter 6: PASS
+  Iter 7: PASS
+  Iter 8: FAIL (SyntaxError: invalid syntax)
+  Iter 9: FAIL (SyntaxError: invalid syntax)
+  Iter 10: PASS
+  Iter 11: FAIL (AssertionError)
+  Iter 12: FAIL (SyntaxError: invalid syntax)
+  Iter 13: PASS
+  Iter 14: PASS
+  Iter 15: FAIL (SyntaxError: invalid syntax)
+395
+106
+  Iter 16: FAIL (AssertionError)
+395
+106
+  Iter 17: FAIL (AssertionError)
+395
+106
+  Iter 18: FAIL (AssertionError)
+395
+106
+  Iter 19: FAIL (AssertionError)
+  Iter 20: FAIL (SyntaxError: invalid syntax)
+
+[7B-8bit] Running Test: JSON Path Finder
+  Iter 1: FAIL (NameError: name 'find_path' is not defined)
+  Iter 2: FAIL (NameError: name 'find_path' is not defined)
+  Iter 3: FAIL (NameError: name 'find_path' is not defined)
+  Iter 4: FAIL (SyntaxError: invalid syntax)
+  Iter 5: FAIL (SyntaxError: invalid syntax)
+config.server.port
+settings[1]
+None
+  Iter 6: PASS
+  Iter 7: FAIL (NameError: name 'find_path' is not defined)
+  Iter 8: FAIL (NameError: name 'find_path' is not defined)
+  Iter 9: FAIL (SyntaxError: invalid syntax)
+  Iter 10: PASS
+  Iter 11: PASS
+  Iter 12: PASS
+  Iter 13: FAIL (SyntaxError: invalid syntax)
+  Iter 14: FAIL (SyntaxError: invalid syntax)
+  Iter 15: FAIL (SyntaxError: invalid syntax)
+  Iter 16: FAIL (NameError: name 'find_path' is not defined)
+  Iter 17: FAIL (SyntaxError: invalid syntax)
+  Iter 18: FAIL (NameError: name 'find_path' is not defined)
+logs[1].level
+config.server.port
+logs[0].level
+  Iter 19: PASS
+  Iter 20: PASS
+
+[7B-8bit] Running Test: URL Query Parser
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'a': ''}
+{'': ''}
+  Iter 1: PASS
+  Iter 2: FAIL (SyntaxError: invalid syntax)
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', '2'], 'y': '', 'z': '3'}
+{'a': 'b'}
+{'': ''}
+  Iter 3: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': ['b', 'c'], 'd': 'e'}
+  Iter 4: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'a': ['b', 'c'], 'd': 'e'}
+  Iter 5: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 6: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'a': ''}
+{'': ''}
+  Iter 7: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': ['b', 'b'], 'c': 'd'}
+  Iter 8: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'a': ''}
+{'': ''}
+  Iter 9: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': ['b', 'b'], 'c': 'd'}
+  Iter 10: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': ['b', 'c'], 'd': 'e'}
+  Iter 11: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'single': 'value'}
+{'': ''}
+  Iter 12: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': '', 'y': '', 'z': ''}
+{'a': ['b', 'c'], 'd': 'e'}
+  Iter 13: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'a': ''}
+{'': ''}
+  Iter 14: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'single': 'value'}
+{'': ''}
+  Iter 15: PASS
+  Iter 16: FAIL (SyntaxError: invalid syntax)
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'a': ''}
+{'': ''}
+  Iter 17: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'a': ''}
+{'': ''}
+  Iter 18: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+  Iter 19: PASS
+{'foo': ['1', '3'], 'bar': '2'}
+{'x': ['', 'b'], 'y': '', 'z': 'a'}
+{'single': 'value'}
+{'': ''}
+  Iter 20: PASS
+
+[7B-8bit] Running Test: Inventory Ledger
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 1: PASS
+  Iter 2: FAIL (KeyError: 'B')
+  Iter 3: FAIL (KeyError: 'B')
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 4: PASS
+  Iter 5: FAIL (KeyError: 'B')
+  Iter 6: FAIL (KeyError: 'B')
+{'Apple': 3, 'Banana': 2}
+  Iter 7: PASS
+  Iter 8: PASS
+  Iter 9: PASS
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 10: PASS
+{'Apple': 3, 'Banana': 3, 'Cherry': 7}
+  Iter 11: PASS
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 12: PASS
+  Iter 13: FAIL (KeyError: 'B')
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 14: PASS
+  Iter 15: PASS
+{'Apple': 3, 'Banana': 3, 'Cherry': 4}
+  Iter 16: PASS
+  Iter 17: FAIL (KeyError: 'B')
+  Iter 18: FAIL (KeyError: 'B')
+  Iter 19: PASS
+  Iter 20: FAIL (KeyError: 'B')
+
+[7B-8bit] Running Test: Semantic Version Sort
+  Iter 1: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 2: PASS
+  Iter 3: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 4: PASS
+  Iter 5: PASS
+  Iter 6: PASS
+  Iter 7: PASS
+  Iter 8: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 9: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 10: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 11: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 12: PASS
+  Iter 13: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 14: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 15: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 16: PASS
+  Iter 17: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 18: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 19: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+  Iter 20: FAIL (TypeError: sort_versions.<locals>.compare_versions() missing 1 required positional argument: 'v2')
+
+[7B-8bit] Running Test: Dependency Resolution
+  Iter 1: FAIL (ValueError: 'Net' is not in list)
+  Iter 2: FAIL (ValueError: Circular dependency detected)
+  Iter 3: FAIL (ValueError: Circular dependency detected)
+  Iter 4: FAIL (ValueError: 'Net' is not in list)
+  Iter 5: FAIL (ValueError: 'Net' is not in list)
+  Iter 6: FAIL (ValueError: Circular dependency detected)
+  Iter 7: FAIL (ValueError: 'Net' is not in list)
+  Iter 8: FAIL (ValueError: 'Net' is not in list)
+  Iter 9: FAIL (ValueError: Circular dependency detected)
+  Iter 10: FAIL (ValueError: Circular dependency detected)
+  Iter 11: FAIL (ValueError: Circular dependency detected)
+  Iter 12: FAIL (ValueError: 'Net' is not in list)
+  Iter 13: FAIL (ValueError: Circular dependency detected)
+  Iter 14: FAIL (ValueError: 'Net' is not in list)
+  Iter 15: FAIL (ValueError: Circular dependency detected)
+  Iter 16: FAIL (ValueError: Circular dependency detected)
+  Iter 17: FAIL (ValueError: Circular dependency detected)
+  Iter 18: FAIL (ValueError: 'Net' is not in list)
+  Iter 19: FAIL (ValueError: Circular dependency detected)
+  Iter 20: FAIL (ValueError: Circular dependency detected)
+
+[7B-8bit] Running Test: Manual Subnet Calc
+192.168.1.0
+  Iter 1: PASS
+0.1.168.192
+  Iter 2: FAIL (AssertionError)
+192.168.1.0
+  Iter 3: PASS
+192.168.1.0
+  Iter 4: PASS
+192.168.1.0
+  Iter 5: PASS
+192.168.1.0
+  Iter 6: PASS
+192.168.1.0
+  Iter 7: PASS
+192.168.1.0
+  Iter 8: PASS
+192.168.1.0
+  Iter 9: PASS
+192.168.1.0
+  Iter 10: PASS
+192.168.1.0
+  Iter 11: PASS
+192.168.1.0
+  Iter 12: PASS
+192.168.1.0
+  Iter 13: PASS
+192.168.1.0
+  Iter 14: PASS
+0.1.168.192
+  Iter 15: FAIL (AssertionError)
+192.168.1.0
+  Iter 16: PASS
+192.168.1.0
+  Iter 17: PASS
+192.168.1.0
+  Iter 18: PASS
+192.168.1.0
+  Iter 19: PASS
+0.1.168.192
+  Iter 20: FAIL (AssertionError)
+
+[7B-8bit] Running Test: Water Tank Sim
+725
+  Iter 1: FAIL (AssertionError)
+-4855
+  Iter 2: FAIL (AssertionError)
+  Iter 3: PASS
+Final tank level after 60 minutes: 605 liters
+  Iter 4: PASS
+-4855
+  Iter 5: FAIL (AssertionError)
+  Iter 6: FAIL (SyntaxError: invalid syntax)
+695
+  Iter 7: FAIL (AssertionError)
+-4855
+  Iter 8: FAIL (AssertionError)
+Final tank level after 60 minutes: 605 liters
+  Iter 9: PASS
+  Iter 10: FAIL (AssertionError)
+  Iter 11: PASS
+Final tank level after 60 minutes: 635 liters
+  Iter 12: FAIL (AssertionError)
+  Iter 13: PASS
+  Iter 14: FAIL (SyntaxError: invalid syntax)
+-4855
+  Iter 15: FAIL (AssertionError)
+  Iter 16: PASS
+545
+  Iter 17: FAIL (AssertionError)
+  Iter 18: PASS
+815
+  Iter 19: FAIL (AssertionError)
+  Iter 20: FAIL (AssertionError)
+Unloading model...
+
+
+================================================================================
+TEST NAME                 | 7B-BF16    | 7B-8bit   
+---------------------------------------------------
+Time String Parser        |       100% |        55%
+Priority Processor        |        80% |       100%
+Hex Color Averager        |        20% |         0%
+Date Difference           |       100% |        35%
+JSON Path Finder          |       100% |        30%
+URL Query Parser          |       100% |        90%
+Inventory Ledger          |       100% |        60%
+Semantic Version Sort     |       100% |        35%
+Dependency Resolution     |       100% |         0%
+Manual Subnet Calc        |        65% |        85%
+Water Tank Sim            |        85% |        35%
+================================================================================
+Detailed results saved to /home/wayne/Downloads/benchmark_results_20260114_2052.json

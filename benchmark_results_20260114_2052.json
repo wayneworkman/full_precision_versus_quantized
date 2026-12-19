@@ -1,0 +1,94 @@
+{
+  "7B-BF16": [
+    {
+      "test_name": "Time String Parser",
+      "score": 100.0
+    },
+    {
+      "test_name": "Priority Processor",
+      "score": 80.0
+    },
+    {
+      "test_name": "Hex Color Averager",
+      "score": 20.0
+    },
+    {
+      "test_name": "Date Difference",
+      "score": 100.0
+    },
+    {
+      "test_name": "JSON Path Finder",
+      "score": 100.0
+    },
+    {
+      "test_name": "URL Query Parser",
+      "score": 100.0
+    },
+    {
+      "test_name": "Inventory Ledger",
+      "score": 100.0
+    },
+    {
+      "test_name": "Semantic Version Sort",
+      "score": 100.0
+    },
+    {
+      "test_name": "Dependency Resolution",
+      "score": 100.0
+    },
+    {
+      "test_name": "Manual Subnet Calc",
+      "score": 65.0
+    },
+    {
+      "test_name": "Water Tank Sim",
+      "score": 85.0
+    }
+  ],
+  "7B-8bit": [
+    {
+      "test_name": "Time String Parser",
+      "score": 55.00000000000001
+    },
+    {
+      "test_name": "Priority Processor",
+      "score": 100.0
+    },
+    {
+      "test_name": "Hex Color Averager",
+      "score": 0.0
+    },
+    {
+      "test_name": "Date Difference",
+      "score": 35.0
+    },
+    {
+      "test_name": "JSON Path Finder",
+      "score": 30.0
+    },
+    {
+      "test_name": "URL Query Parser",
+      "score": 90.0
+    },
+    {
+      "test_name": "Inventory Ledger",
+      "score": 60.0
+    },
+    {
+      "test_name": "Semantic Version Sort",
+      "score": 35.0
+    },
+    {
+      "test_name": "Dependency Resolution",
+      "score": 0.0
+    },
+    {
+      "test_name": "Manual Subnet Calc",
+      "score": 85.0
+    },
+    {
+      "test_name": "Water Tank Sim",
+      "score": 35.0
+    }
+  ]
+}
